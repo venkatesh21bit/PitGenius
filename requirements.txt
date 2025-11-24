@@ -1,0 +1,27 @@
+# Toyota GR Cup Race Strategy Optimizer - Requirements
+
+# Core data processing
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=12.0.0  # For Parquet file support
+
+# Machine learning
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+joblib>=1.3.0
+
+# Optional: For large telemetry files
+dask[dataframe]>=2023.1.0
+
+# API and web server
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+pydantic>=2.0.0
+
+# Optional: For caching and pub/sub
+redis>=4.6.0
+
+# Utilities
+python-dotenv>=1.0.0

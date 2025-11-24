@@ -1,0 +1,32 @@
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+.venv
+venv
+.pytest_cache
+
+# Dataset (too large for deployment)
+dataset/
+
+# Development
+.git
+.gitignore
+.vscode
+.idea
+*.md
+README.md
+
+# Frontend
+frontend/
+
+# OS
+.DS_Store
+Thumbs.db
